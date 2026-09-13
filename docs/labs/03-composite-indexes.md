@@ -2,7 +2,7 @@
 
 ## Source reference
 
-This lab extends the composite-index and SARGability guidance in [SQL/Query Optimization by Nitin K Chaurasia](https://nitinkc.github.io/sql/query-optimization/) with PostgreSQL column-order and write-cost experiments.
+This lab extends the composite-index and SARGability guidance in [SQL/Query Optimization](https://nitinkc.github.io/sql/query-optimization/) with PostgreSQL column-order and write-cost experiments.
 
 ## Scenario
 

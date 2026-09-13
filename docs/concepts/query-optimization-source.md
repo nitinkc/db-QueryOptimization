@@ -2,7 +2,7 @@
 
 ## Source
 
-This coverage guide uses [SQL/Query Optimization by Nitin K Chaurasia](https://nitinkc.github.io/sql/query-optimization/) as a reference and adapts its cross-database terminology to PostgreSQL 17. The source was last updated June 18, 2024.
+This coverage guide uses [SQL/Query Optimization](https://nitinkc.github.io/sql/query-optimization/) as a reference and adapts its cross-database terminology to PostgreSQL 17. The source was last updated June 18, 2024.
 
 ## Coverage map
 

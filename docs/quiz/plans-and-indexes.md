@@ -4,7 +4,7 @@ Complete [Labs 01–03](../curriculum.md) first.
 
 ## Source reference
 
-Several index and full-scan questions apply concepts from [SQL/Query Optimization by Nitin K Chaurasia](https://nitinkc.github.io/sql/query-optimization/) using PostgreSQL evidence and terminology.
+Several index and full-scan questions apply concepts from [SQL/Query Optimization](https://nitinkc.github.io/sql/query-optimization/) using PostgreSQL evidence and terminology.
 
 <quiz>
 A query returns 50 rows, but a plan node processes 500,000 rows. Which number is more useful for locating wasted work?

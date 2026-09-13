@@ -50,7 +50,7 @@ Connect with host `postgres`, port `5432`, database `commerce_lab`, user/passwor
 
 ## Reference alignment
 
-The curriculum covers and PostgreSQL-adapts the index and SARGability concepts in [SQL/Query Optimization by Nitin K Chaurasia](https://nitinkc.github.io/sql/query-optimization/). See the [source coverage map](docs/concepts/query-optimization-source.md) for exact mappings and cross-engine terminology corrections.
+The curriculum covers and PostgreSQL-adapts the index and SARGability concepts in [SQL/Query Optimization](https://nitinkc.github.io/sql/query-optimization/). See the [source coverage map](docs/concepts/query-optimization-source.md) for exact mappings and cross-engine terminology corrections.
 
 ## Mental model
 

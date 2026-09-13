@@ -2,7 +2,7 @@
 
 ## Source reference
 
-This lab extends the execution-plan introduction in [SQL/Query Optimization by Nitin K Chaurasia](https://nitinkc.github.io/sql/query-optimization/) with PostgreSQL actual rows, loops, buffers, settings, and repeated measurement.
+This lab extends the execution-plan introduction in [SQL/Query Optimization](https://nitinkc.github.io/sql/query-optimization/) with PostgreSQL actual rows, loops, buffers, settings, and repeated measurement.
 
 ## Business requirement
 

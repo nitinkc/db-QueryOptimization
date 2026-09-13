@@ -4,7 +4,7 @@ These quizzes test diagnostic reasoning rather than memorized tuning rules. Comp
 
 ## Referenced material
 
-The index-focused checkpoints cover and PostgreSQL-adapt [SQL/Query Optimization by Nitin K Chaurasia](https://nitinkc.github.io/sql/query-optimization/). The [source alignment guide](../concepts/query-optimization-source.md) maps every article concept and explains cross-engine terminology differences.
+The index-focused checkpoints cover and PostgreSQL-adapt [SQL/Query Optimization](https://nitinkc.github.io/sql/query-optimization/). The [source alignment guide](../concepts/query-optimization-source.md) maps every article concept and explains cross-engine terminology differences.
 
 | Checkpoint | Labs | Focus |
 |---|---|---|

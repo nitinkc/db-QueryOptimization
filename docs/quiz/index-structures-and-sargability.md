@@ -2,7 +2,7 @@
 
 ## Source reference
 
-These questions cover and PostgreSQL-adapt the concepts in [SQL/Query Optimization by Nitin K Chaurasia](https://nitinkc.github.io/sql/query-optimization/). Read the [source alignment and terminology notes](../concepts/query-optimization-source.md) before treating cross-engine index names as PostgreSQL features.
+These questions cover and PostgreSQL-adapt the concepts in [SQL/Query Optimization](https://nitinkc.github.io/sql/query-optimization/). Read the [source alignment and terminology notes](../concepts/query-optimization-source.md) before treating cross-engine index names as PostgreSQL features.
 
 <quiz>
 Which predicates can ordinarily use a B-tree range search on an indexed numeric column?

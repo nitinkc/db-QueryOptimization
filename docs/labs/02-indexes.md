@@ -2,7 +2,7 @@
 
 ## Source reference
 
-This lab applies and PostgreSQL-adapts concepts from [SQL/Query Optimization by Nitin K Chaurasia](https://nitinkc.github.io/sql/query-optimization/). See the [coverage and terminology guide](../concepts/query-optimization-source.md).
+This lab applies and PostgreSQL-adapts concepts from [SQL/Query Optimization](https://nitinkc.github.io/sql/query-optimization/). See the [coverage and terminology guide](../concepts/query-optimization-source.md).
 
 ## Scenario
 

@@ -1,7 +1,7 @@
 site_name: SQL Performance Lab
 site_description: Evidence-driven PostgreSQL query optimization labs
 repo_name: sql-performance-lab
-repo_url: https://github.com/yourusername/sql-performance-lab
+repo_url: https://github.com/nitinkc/SQL-QueryOptimization-tutorials
 theme:
   name: material
   features:

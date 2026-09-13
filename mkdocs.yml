@@ -1,0 +1,94 @@
+site_name: SQL Performance Lab
+site_description: Evidence-driven PostgreSQL query optimization labs
+repo_name: sql-performance-lab
+repo_url: https://github.com/yourusername/sql-performance-lab
+theme:
+  name: material
+  features:
+    # Navigation
+    - navigation.tabs
+#    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.expand
+    - navigation.indexes      # section landing pages (quiz/, sessions/)
+    - navigation.path
+    - navigation.top           # Back-to-top button
+    - navigation.footer        # Prev/Next page links
+    # navigation.instant disabled — breaks live reload (re-enable for production builds)
+    # - navigation.instant
+    # - navigation.instant.progress
+    # Search
+    - search.suggest
+    - search.highlight
+    - search.share
+    # Content
+    - content.code.copy
+    - content.code.annotate    # (1) style code annotations
+    - content.tabs.link        # Sync tabs across page
+    - content.tooltips
+  palette:
+    - scheme: default
+      primary: blue grey
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: blue grey
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+  - tables
+plugins:
+  - search
+  - mkdocs_quiz
+strict: true
+
+
+nav:
+  - Home: index.md
+  - Get started:
+      - Quick start: getting-started.md
+      - Training contract: training-contract.md
+      - Project layout: project-layout.md
+      - Local Docker: local-docker.md
+      - Lab operations: operations.md
+      - Source alignment: concepts/query-optimization-source.md
+  - Learning path:
+      - Curriculum: curriculum.md
+      - Lab 01 — Baseline: labs/01-baseline.md
+      - Lab 02 — Index access paths: labs/02-indexes.md
+      - Lab 03 — Composite indexes: labs/03-composite-indexes.md
+      - Lab 04 — Join optimization: labs/04-joins.md
+      - Lab 05 — Cardinality and skew: labs/05-cardinality.md
+      - Lab 06 — Query rewrites: labs/06-rewrites.md
+      - Lab 07 — Sort and aggregate: labs/07-sorting.md
+      - Lab 08 — Pagination: labs/08-pagination.md
+      - Lab 09 — Partitioning: labs/09-partitioning.md
+      - Lab 10 — Incident diagnosis: labs/10-incidents.md
+      - Lab 11 — Concurrency and locks: labs/11-concurrency.md
+      - Lab 12 — Maintenance: labs/12-maintenance.md
+      - Lab 13 — Advanced execution: labs/13-advanced.md
+      - Lab 14 — Beyond PostgreSQL: labs/14-beyond-postgres.md
+      - Final simulation: labs/final-simulation.md
+  - Quizzes:
+      - Quiz overview: quiz/index.md
+      - Plans and indexes: quiz/plans-and-indexes.md
+      - Index structures and SARGability: quiz/index-structures-and-sargability.md
+      - Joins and estimates: quiz/joins-and-estimates.md
+      - Resources and scale: quiz/resources-and-scale.md
+      - Production operations: quiz/production-operations.md
+      - Architecture and capstone: quiz/architecture-and-capstone.md
+  - Deployment:
+      - Running on GCP: gcp.md

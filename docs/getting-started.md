@@ -62,4 +62,24 @@ Then open [http://localhost:5050](http://localhost:5050). Sign in with the value
 | Username | `lab` |
 | Password | `lab` |
 
+## Connect with DBeaver or another GUI
+
+If you prefer a desktop client, [DBeaver Community Edition](https://dbeaver.io/) is a free, open-source option that visualizes execution plans. Connect with the same settings:
+
+| Setting | Default |
+|---|---|
+| Host | `localhost` |
+| Port | `5432` |
+| Database | `commerce_lab` |
+| Username | `lab` |
+| Password | `lab` |
+
+To see a visual query plan in DBeaver:
+
+1. Open **SQL Editor** and write or paste a query.
+2. Click **Explain Execution Plan** (or press `Ctrl+Shift+E` / `Cmd+Shift+E`).
+3. DBeaver shows the plan as a tree with estimated and actual costs, row counts, and node types.
+
+Other open-source PostgreSQL clients such as [Beekeeper Studio](https://www.beekeeperstudio.io/) or [pgAdmin](https://www.pgadmin.org/) (already included above) can also display plans. Use whichever tool lets you compare plans quickly.
+
 See [Local Docker](local-docker.md) for lifecycle, port, and reset commands.

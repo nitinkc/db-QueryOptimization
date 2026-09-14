@@ -26,7 +26,6 @@ make first-lab
 # Continue only after stating a hypothesis:
 make experiment LAB=01-baseline
 ```
-
 Use `make lab LAB=02-indexes` to start another module. Use `PROFILE=small` for observable local experiments after validating the setup. `test` only verifies correctness.
 
 | Profile | Customers | Products | Orders | Order items (approx.) | Activity | Intended use |
@@ -50,7 +49,7 @@ Connect with host `postgres`, port `5432`, database `commerce_lab`, user/passwor
 
 ## Reference alignment
 
-The curriculum covers and PostgreSQL-adapts the index and SARGability concepts in [SQL/Query Optimization](https://nitinkc.github.io/sql/query-optimization/). See the [source coverage map](docs/concepts/query-optimization-source.md) for exact mappings and cross-engine terminology corrections.
+The curriculum covers and PostgreSQL-adapts the index and SARGability concepts in [SQL/Query Optimization by Nitin K Chaurasia](https://nitinkc.github.io/sql/query-optimization/). See the [source coverage map](docs/concepts/query-optimization-source.md) for exact mappings and cross-engine terminology corrections.
 
 ## Mental model
 

@@ -1,6 +1,7 @@
 # Run locally with Docker
 
-Docker Compose runs PostgreSQL 17, optional pgAdmin, and an optional live MkDocs server. Run all commands from the repository root.
+Docker Compose runs PostgreSQL 17, optional pgAdmin, and an optional live MkDocs server.
+Run all commands from the repository root.
 
 ## Configure local values
 
@@ -14,7 +15,10 @@ The checked-in defaults are suitable for a disposable local lab. Edit `.env` if 
 
 ## Is Make required?
 
-No. The `Makefile` is an optional convenience layer over Docker Compose, shell scripts, and `psql`. Use the Make workflow when GNU Make is installed, or use the equivalent commands below. See [Project layout](project-layout.md) for why both `Makefile` and `compose.yaml` are kept at the repository root.
+No. The `Makefile` is an optional convenience layer over Docker Compose, shell scripts, and `psql`.
+Use the Make workflow when GNU Make is installed, or use the equivalent commands below.
+
+See [Project layout](project-layout.md) for why both `Makefile` and `compose.yaml` are kept at the repository root.
 
 ## Run with Make
 
